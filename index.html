@@ -269,4 +269,145 @@
   <!-- ===================================================================== -->
   <section id="hero" class="relative min-h-screen pt-28 pb-20 flex items-center justify-center overflow-hidden z-10">
     <!-- Dual Atmospheric Aura -->
-    <div class="absolute top-1/4 -left-32 w-[520px] h-[520px
+    <div class="absolute top-1/4 -left-32 w-[520px] h-[520px] bg-cryo/15 rounded-full blur-[150px] pointer-events-none"></div>
+    <div class="absolute bottom-1/4 -right-32 w-[520px] h-[520px] bg-thermal/15 rounded-full blur-[150px] pointer-events-none"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,#050608_85%)] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-6 w-full grid lg:grid-cols-12 gap-12 items-center relative z-10">
+      
+      <!-- Left Typography & CTAs -->
+      <div class="lg:col-span-6 text-center lg:text-left space-y-7">
+        <!-- Subtitle Pill -->
+        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-panel border border-white/10">
+          <span class="w-2 h-2 rounded-full bg-gradient-to-r from-cryo to-thermal"></span>
+          <span class="font-mono text-xs uppercase tracking-[0.2em] text-slate-300">
+            Not just gloves. Your hands' new superpower.
+          </span>
+        </div>
+
+        <!-- Main Slogan -->
+        <h1 class="font-display font-bold text-5xl sm:text-6xl xl:text-7xl leading-[1.03] tracking-tight text-white">
+          FEEL THE <span class="text-gradient-cryo">FUTURE.</span><br />
+          TOUCH THE <span class="text-gradient-thermal">IMPOSSIBLE.</span>
+        </h1>
+
+        <!-- Short Description -->
+        <p class="text-slate-300/90 text-lg sm:text-xl font-light max-w-xl mx-auto lg:mx-0 leading-relaxed">
+          Meet the next generation of smart gloves. Designed with premium wool. Powered by intelligent technology.
+        </p>
+
+        <!-- Dual Animated Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+          <a href="#technology" class="btn-shimmer w-full sm:w-auto px-8 py-4 rounded-full font-display font-semibold text-sm tracking-wider uppercase bg-gradient-to-r from-cryo via-blue-500 to-thermal text-white shadow-[0_0_35px_rgba(0,240,255,0.35)] hover:shadow-[0_0_50px_rgba(255,85,0,0.55)] transition-all duration-300 text-center">
+            Discover The Technology
+          </a>
+          <a href="#climate" class="w-full sm:w-auto px-8 py-4 rounded-full font-display font-semibold text-sm tracking-wider uppercase glass-panel border border-white/15 text-white hover:border-cryo/60 hover:bg-white/5 transition-all duration-300 text-center flex items-center justify-center gap-2">
+            <span>Explore The Gloves</span>
+            <svg class="w-4 h-4 text-cryo" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+
+        <!-- Micro Telemetry Specs -->
+        <div class="pt-6 grid grid-cols-3 gap-4 border-t border-white/10 max-w-lg mx-auto lg:mx-0">
+          <div>
+            <div class="font-mono text-xs text-slate-500 uppercase">Thermal Range</div>
+            <div class="font-display font-semibold text-lg text-white mt-0.5">-10°C → +45°C</div>
+          </div>
+          <div>
+            <div class="font-mono text-xs text-slate-500 uppercase">Response Time</div>
+            <div class="font-display font-semibold text-lg text-cryo mt-0.5">0.8 Seconds</div>
+          </div>
+          <div>
+            <div class="font-mono text-xs text-slate-500 uppercase">Weave Grade</div>
+            <div class="font-display font-semibold text-lg text-thermal mt-0.5">16.5μ Merino</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Massive Futuristic 3D-Style Smart Glove Visual -->
+      <div class="lg:col-span-6 relative flex items-center justify-center" id="gloveStage">
+        <!-- Orbital Halo Rings -->
+        <div class="absolute w-[340px] h-[340px] sm:w-[460px] sm:h-[460px] rounded-full border border-cryo/20 animate-spin-slow pointer-events-none"></div>
+        <div class="absolute w-[280px] h-[280px] sm:w-[390px] sm:h-[390px] rounded-full border border-dashed border-thermal/25 animate-spin-reverse pointer-events-none"></div>
+        
+        <!-- Center Energy Bloom -->
+        <div class="absolute w-72 h-72 rounded-full bg-gradient-to-tr from-cryo/30 via-blue-600/20 to-thermal/30 blur-3xl animate-pulse-glow"></div>
+
+        <!-- Floating Futuristic 3D-Rendered SVG Smart Glove -->
+        <div class="relative w-full max-w-[490px] animate-float transition-transform duration-200 ease-out" id="heroGloveCard">
+          <svg viewBox="0 0 520 560" class="w-full h-auto drop-shadow-[0_25px_55px_rgba(0,0,0,0.85)]" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <!-- 3D Wool Body Metallic Dark Gradient -->
+              <linearGradient id="gloveBody" x1="110" y1="80" x2="410" y2="490" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#262C3A"/>
+                <stop offset="45%" stop-color="#141822"/>
+                <stop offset="100%" stop-color="#090B10"/>
+              </linearGradient>
+
+              <!-- Rim Highlight Left (Cryo Blue) -->
+              <linearGradient id="cryoRim" x1="90" y1="120" x2="260" y2="480" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#00F0FF"/>
+                <stop offset="60%" stop-color="#2563EB" stop-opacity="0.4"/>
+                <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+              </linearGradient>
+
+              <!-- Rim Highlight Right (Thermal Orange) -->
+              <linearGradient id="thermalRim" x1="420" y1="140" x2="250" y2="500" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FF5500"/>
+                <stop offset="60%" stop-color="#FFB800" stop-opacity="0.4"/>
+                <stop offset="100%" stop-color="#FF5500" stop-opacity="0"/>
+              </linearGradient>
+
+              <!-- Core Microchip Gradient -->
+              <linearGradient id="chipGlow" x1="215" y1="280" x2="305" y2="370" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#00F0FF"/>
+                <stop offset="50%" stop-color="#3B82F6"/>
+                <stop offset="100%" stop-color="#FF5500"/>
+              </linearGradient>
+
+              <!-- Subtle Wool Texture Pattern -->
+              <pattern id="woolPattern" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+                <path d="M0 6H12M6 0V12" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>
+              </pattern>
+
+              <filter id="neonBlur" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="6" result="blur"/>
+                <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+              </filter>
+            </defs>
+
+            <!-- Outer Ambient Hologram Aura -->
+            <path d="M175 480 L165 360 L105 290 C92 275 96 252 113 244 C128 237 146 244 156 258 L178 288 L175 145 C175 128 189 114 206 114 C223 114 237 128 237 145 L240 235 L245 110 C245 92 260 78 278 78 C296 78 310 92 310 110 L308 235 L318 128 C318 111 332 98 349 98 C366 98 379 111 379 128 L372 252 L385 175 C388 159 403 149 419 152 C435 155 445 170 442 186 L418 345 L395 480 Z"
+                  stroke="url(#chipGlow)" stroke-width="2" opacity="0.35" filter="url(#neonBlur)"/>
+
+            <!-- Main Sculpted Smart Glove Silhouette -->
+            <path d="M178 485 L168 362 L108 292 C95 277 99 254 116 246 C131 239 149 246 159 260 L180 290 L177 146 C177 129 191 115 208 115 C225 115 239 129 239 146 L242 236 L247 111 C247 93 262 79 280 79 C298 79 312 93 312 111 L310 236 L320 129 C320 112 334 99 351 99 C368 99 381 112 381 129 L374 254 L387 177 C390 161 405 151 421 154 C437 157 447 172 444 188 L420 347 L397 485 Z"
+                  fill="url(#gloveBody)" stroke="url(#cryoRim)" stroke-width="2.5"/>
+
+            <!-- Overlay Thermal Rim Accent -->
+            <path d="M178 485 L168 362 L108 292 C95 277 99 254 116 246 C131 239 149 246 159 260 L180 290 L177 146 C177 129 191 115 208 115 C225 115 239 129 239 146 L242 236 L247 111 C247 93 262 79 280 79 C298 79 312 93 312 111 L310 236 L320 129 C320 112 334 99 351 99 C368 99 381 112 381 129 L374 254 L387 177 C390 161 405 151 421 154 C437 157 447 172 444 188 L420 347 L397 485 Z"
+                  fill="url(#woolPattern)" stroke="url(#thermalRim)" stroke-width="2"/>
+
+            <!-- Ribbed Luxury Merino Cuff -->
+            <rect x="176" y="425" width="223" height="62" rx="14" fill="#0B0E15" stroke="rgba(255,255,255,0.14)" stroke-width="1.5"/>
+            <line x1="196" y1="432" x2="196" y2="480" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+            <line x1="216" y1="432" x2="216" y2="480" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+            <line x1="236" y1="432" x2="236" y2="480" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+            <line x1="256" y1="432" x2="256" y2="480" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+            <line x1="276" y1="432" x2="276" y2="480" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+            <line x1="296" y1="432" x2="296" y2="480" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+            <line x1="316" y1="432" x2="316" y2="480" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+            <line x1="336" y1="432" x2="336" y2="480" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+            <line x1="356" y1="432" x2="356" y2="480" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+            <line x1="376" y1="432" x2="376" y2="480" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+
+            <!-- Conductive Thermal/Cryo Neural Veins (Animated Flow) -->
+            <!-- Index & Thumb Cryo Blue Circuits -->
+            <path d="M242 325 L208 265 L208 148" stroke="#00F0FF" stroke-width="2.2" stroke-linecap="round" class="circuit-flow-blue" filter="url(#neonBlur)"/>
+            <path d="M235 340 L175 305 L128 268" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" class="circuit-flow-blue"/>
+            <path d="M265 315 L278 230 L279 112" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" class="circuit-flow-blue"/>
+
+            <!-- Ring & Pinky Thermal Orange Circuits -->
+            <path d="M295 318 L338 242 L350 132" stroke="#FF5500" stroke-width="2.2" stroke-linecap="round" class="circuit-flow-orange" filter="url(#neonBlur)"/>
+            <path d="M308 335 L378 282 L412 185" stroke="#FFB800" stroke-width="2" stroke-linecap="round" class="circuit-flow-orange"/>
+            <path d="M280 375 L280 422" stroke="url(#chipGlow)" stroke-width="2.5" stroke
